@@ -1,0 +1,5 @@
+.vscode/
+.directory
+*.exe
+*.o
+*.out
