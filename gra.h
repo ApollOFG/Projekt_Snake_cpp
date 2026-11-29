@@ -7,6 +7,13 @@
 #include <vector>
 
 
+enum PoziomTrudnosci{
+    WOLNY = 200000,
+    NORMALNY = 120000,
+    SZYBKI = 80000
+};
+
+
 class SilnikGry{
     private:
     Plansza plansza;
@@ -14,6 +21,7 @@ class SilnikGry{
     jablko bonus;
     Punkty wynik;
     bool czyKoniec;
+    int predkoscGry;
 
     std::vector<ObiektNaPlanszy*> obiekt_plansza;
 
@@ -23,7 +31,7 @@ class SilnikGry{
     void rysujKlatke();
 
     public:
-    SilnikGry(int szerokoscPlanszy, int wysokoscPlanszy);
+    SilnikGry(int szerokoscPlanszy, int wysokoscPlanszy, PoziomTrudnosci poziom);
 
     void uruchom();
 };

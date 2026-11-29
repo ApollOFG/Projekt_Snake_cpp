@@ -10,9 +10,10 @@ using namespace std;
 
 
 
-SilnikGry::SilnikGry(int sz, int wys):plansza(sz,wys), gracz(sz/2, wys/2), bonus(2,2) {
+SilnikGry::SilnikGry(int sz, int wys, PoziomTrudnosci poziom):plansza(sz,wys), gracz(sz/2, wys/2), bonus(2,2) {
     srand(time(NULL));
     czyKoniec = false;
+    predkoscGry = poziom;
     
     obiekt_plansza.push_back(&gracz);
     obiekt_plansza.push_back(&bonus);
@@ -23,7 +24,7 @@ void SilnikGry ::uruchom(){
         obsluzWejscie();
         aktualizujLogike();
         rysujKlatke();
-        usleep(150000);
+        usleep(predkoscGry);
     }
     cout << "\n GAME OVER \n Twój wynik to: " << wynik << "\n";  
 }
