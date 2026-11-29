@@ -41,3 +41,6 @@ bool Waz::czyZderzenieZeSoba() const {
     }
     return false;
 }
+const std::vector<Punkt>& Waz::getSegmenty() const {
+    return segmenty;
+}
