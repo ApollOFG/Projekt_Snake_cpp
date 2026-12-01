@@ -29,7 +29,6 @@ class SilnikGry{
 
     std::vector<ObiektNaPlanszy*> obiekt_plansza;
 
-    // bool czyWcisnietoKlawisz();
     void obsluzWejscie();
     void aktualizujLogike();
     void rysujKlatke();

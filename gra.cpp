@@ -91,42 +91,5 @@ void SilnikGry::rysujKlatke(){
         okno.draw(kafelek); 
     }
     okno.display();
-//     plansza.rysujScene(gracz, bonus);
-
-//     cout << wynik << "\n";
-
-//    cout << "Aktywne byty na mapie: ";
-//     for (ObiektNaPlanszy* obj : obiekt_plansza) {
-//         obj->rysuj(); 
-//         std::cout << " ";
-//     }
-    // std::cout << "\n(Sterowanie: Strzalki, Wyjscie: Q)\n";
 
 }
-
-
-// bool SilnikGry::czyWcisnietoKlawisz() {
-//     struct termios staryTryb, nowyTryb;
-//     int znak;
-//     int stareFlagi;
-
-//     tcgetattr(STDIN_FILENO, &staryTryb);
-//     nowyTryb = staryTryb;
-
-//     nowyTryb.c_lflag &= ~(ICANON | ECHO);
-//     tcsetattr (STDIN_FILENO, TCSANOW, &nowyTryb);
-
-//     stareFlagi = fcntl(STDIN_FILENO, F_GETFL, 0);
-//     fcntl(STDIN_FILENO, F_SETFL, stareFlagi | O_NONBLOCK);
-
-//     znak = getchar();
-
-//     tcsetattr(STDIN_FILENO, TCSANOW, &staryTryb);
-//     fcntl(STDIN_FILENO, F_SETFL, stareFlagi);
-
-//     if(znak != EOF){
-//     ungetc (znak, stdin);
-//     return true;
-//     }
-//     return false;
-// }
