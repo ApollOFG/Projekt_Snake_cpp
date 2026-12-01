@@ -26,7 +26,7 @@ int main(){
         }
 
 
-        SilnikGry gra(15,15, poziom);
+        SilnikGry gra(35,35, poziom);
         gra.uruchom();
 
     }

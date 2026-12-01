@@ -5,3 +5,4 @@
 *.out
 echo "snake" >> .gitignore
 snake
+app
